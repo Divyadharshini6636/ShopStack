@@ -1,0 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+:root{font-family:'DM Sans',sans-serif;color:#262820;background:#fbfaf7;font-synthesis:none;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;font-optical-sizing:auto;font-weight:400;--ink:#262820;--muted:#77786e;--olive:#52624b;--orange:#e67e53;--cream:#f2eadc;--line:#e9e6de;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}html{min-width:360px;scroll-behavior:smooth}body{margin:0;min-width:360px}button,input{font:inherit}button,a{-webkit-tap-highlight-color:transparent}button{color:inherit}a{color:inherit;text-decoration:none}button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #d88968;outline-offset:3px}::selection{background:#dce4d5;color:#262820}

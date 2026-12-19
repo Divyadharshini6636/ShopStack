@@ -1,0 +1,24 @@
+# Environment files and secrets
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Dependencies and build output
+node_modules/
+frontend/dist/
+backend/target/
+apache-maven-*/
+
+# Logs
+*.log
+
+# Local uploaded images
+backend/uploads/
+
+# IDE and OS files
+.idea/
+.DS_Store
+Thumbs.db

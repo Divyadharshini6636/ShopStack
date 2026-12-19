@@ -1,0 +1,4 @@
+ALTER TABLE products ADD COLUMN active BOOLEAN NOT NULL DEFAULT TRUE;
+
+ALTER TABLE vendor_profiles ADD COLUMN business_description VARCHAR(2000) NOT NULL DEFAULT '';
+ALTER TABLE vendor_profiles ADD COLUMN logo_url VARCHAR(1000);
